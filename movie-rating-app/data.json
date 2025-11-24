@@ -1,0 +1,73 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "genre": ["Drama"],
+      "director": "Frank Darabont",
+      "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "poster": "🎬",
+      "averageRating": 4.8,
+      "totalRatings": 150,
+      "reviews": [
+        {"rating": 5, "review": "One of the greatest movies ever made!"},
+        {"rating": 4, "review": "Excellent storytelling and acting."}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Godfather",
+      "year": 1972,
+      "genre": ["Crime", "Drama"],
+      "director": "Francis Ford Coppola",
+      "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "poster": "🎬",
+      "averageRating": 4.7,
+      "totalRatings": 120,
+      "reviews": [
+        {"rating": 5, "review": "Masterpiece! Marlon Brando was incredible."}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genre": ["Action", "Crime", "Drama"],
+      "director": "Christopher Nolan",
+      "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests.",
+      "poster": "🎬",
+      "averageRating": 4.9,
+      "totalRatings": 200,
+      "reviews": [
+        {"rating": 5, "review": "Heath Ledger's Joker is legendary!"}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "genre": ["Crime", "Drama"],
+      "director": "Quentin Tarantino",
+      "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+      "poster": "🎬",
+      "averageRating": 4.6,
+      "totalRatings": 180,
+      "reviews": []
+    },
+    {
+      "id": 5,
+      "title": "Forrest Gump",
+      "year": 1994,
+      "genre": ["Drama", "Romance"],
+      "director": "Robert Zemeckis",
+      "description": "The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other historical events unfold from the perspective of an Alabama man.",
+      "poster": "🎬",
+      "averageRating": 4.5,
+      "totalRatings": 160,
+      "reviews": [
+        {"rating": 5, "review": "Tom Hanks at his best!"}
+      ]
+    }
+  ]
+}
